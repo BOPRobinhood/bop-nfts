@@ -1,0 +1,4 @@
+# OS / editor junk only — keep the PNGs tracked
+.DS_Store
+Thumbs.db
+*.tmp
